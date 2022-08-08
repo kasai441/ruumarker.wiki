@@ -1,14 +1,6 @@
-別途AWS S3の認証情報が必要なので、完全別環境での動作確認はしていませんが、参考のために手順を記載します。
+完全別環境での動作確認はしていませんが、参考のために手順を記載します。
 
 ```shell
-# 本番環境のDBを設定する
-
-# 元プロジェクトの秘密情報を削除
-rm -rf config/credentials.yml.enc
-
-# AWSの認証情報を入力する
-EDITOR="vi" bin/rails credentials:edit
-
 # Node.jsとRailsの環境をproductionにする
 export NODE_ENV=production
 export RAILS_ENV=production
